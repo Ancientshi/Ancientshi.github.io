@@ -4,7 +4,7 @@ title: "Yunxiao Shi | Academic Homepage"
 description: "Yunxiao Shi's academic homepage, featuring research on LLM agents, retrieval-augmented generation, recommender systems, and information retrieval."
 excerpt: ""
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
@@ -18,50 +18,73 @@ redirect_from:
 
 <span class='anchor' id='-About_Me'></span>
 
+I’m **Yunxiao Shi** (石韵虓, xiāo), a Research Fellow in the School of Computing at the Australian National University (ANU). I work with Dr Ahad N. Zehmakan and Prof. Jing Jiang. I received my PhD in Information Systems from the University of Technology Sydney (UTS), supervised by Prof. Min Xu and Prof. Qiang Wu.
 
+I study how large language model (LLM) agents find information, recommend resources and analyse data. My current work asks how agents choose the tools they need and how a change in an analyst’s instructions affects later steps in an analysis.
 
-I’m Yunxiao Shi (石韵虓, xiāo). Currently I am a Research Fellow in the School of Computing, Australian National University, working with Prof. Ahad N. Zehmakan and Prof. Jing Jiang. I am recently completing my PhD degree at the University of Technology Sydney, supervised by Prof. Min Xu and co-supervised by Prof. Qiang Wu. I have published in leading venues such as ICML, ECAI, ACL, EMNLP, ICLR, ACM Multimedia, and ADMA, as well as journals including DMKD, TOIS, EAAI and Neurocomputing. I also serve as reviewer for NIPS, IEEE TKDE, IEEE TMM, Neural Networks, and Frontiers in AI. In addition, I am the Co-Founder of **[Achieva AI](https://www.achieva-ai.com)**, utilizing AI agent to do international student educational consulting in Australia.
-<!-- <a href='https://scholar.google.com/citations?user=yQZTu58AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=Citation"></a> -->
-
-<span style="color:#A0522D; font-family:'Georgia', serif; font-weight:500;">
-I am actively exploring research problems and potential collaborations in LLMs, Agents, Recommender Systems and Information Retrieval Systems.
-</span>
-
-
+I welcome collaborations on LLM agents, information retrieval and recommender systems. I also co-founded [Achieva AI](https://www.achieva-edu.com/), which develops software for international education.
 
 <span class='anchor' id='-News'></span>
 
 # 📰 News
-* *2026.09* — Our paper, “Vision-Language Model Data Sampling via Coverage-Centric Strategy,” by Xing Zi, *Yunxiao Shi*, et al., has been accepted by Engineering Applications of Artificial Intelligence. Congratulations to Xing! This collaboration started when we were both first-year PhD students.
 
-* *2026.06*, Invited to give a research talk at the School of Computer Science and Engineering, Nanjing University of Science and Technology.
-  Talk title: *Large Language Model Agent Systems for Question-Answering Style Information Retrieval and Recommendation*.
+* *2026.12* — I am the main supervisor for a new [ANU Honours project on human steering in data science agents](https://comp.anu.edu.au/study/projects/how-human-steering-propagates-in-data-science-agents/).
 
-* *2026.05*, Invited to attend the Nanhu Young Scholars Talent Forum at South-Central Minzu University, and gave a research talk and academic exchange at the College of Computer Science.
+* *2026.12* — Our [paper on predicting lane change trajectories](https://doi.org/10.1016/j.trc.2026.106215) with colleagues at the University of Queensland, Queensland University of Technology and UTS appeared online in *Transportation Research Part C: Emerging Technologies*.
 
-* *2026.05*, One paper was accepted by ICML 2026: *AgentSelect: Benchmark for Narrative Query-to-Agent Recommendation*.
+* *2026.12* — [ANUMAS 2027](https://anumas.nci.org.au/outcomes/2027/) awarded our team 400 kSU on NCI’s Gadi supercomputer for research on data science agents.
 
-* *2026.05*, Achieva AI was selected as a finalist for The PIEoneer Awards 2026 in the category of *Digital Innovation of the Year – Student Recruitment*.
+* *2026.11* — UTS conferred my PhD in Information Systems on 25 November.
+
+* *2026.09* — I joined the School of Computing at ANU as a Research Fellow.
+
+* *2026.09* — *Engineering Applications of Artificial Intelligence* accepted [our paper on vision-language sample scoring](https://doi.org/10.1016/j.engappai.2026.116201). Congratulations to Xing! We started this collaboration as first-year PhD students.
+
+* *2026.06* — I gave an invited talk on *Large Language Model Agent Systems for Question-Answering Style Information Retrieval and Recommendation* at Nanjing University of Science and Technology.
+
+* *2026.05* — I gave an invited research talk at the Nanhu Young Scholars Talent Forum at South-Central Minzu University.
+
+* *2026.05* — ICML 2026 accepted [AgentSelect: Benchmark for Narrative Query-to-Agent Recommendation](https://proceedings.mlr.press/v306/shi26ac.html).
+
+* *2026.05* — Achieva AI was selected as a finalist for The PIEoneer Awards 2026 in the category of *Digital Innovation of the Year – Student Recruitment*.
 
 
 <span class='anchor' id='-Education'></span>
 
 # 🎓 Education
-- *2022.07 – 2026.07*, University of Technology Sydney, PhD in Information System
-- *2021.09 – 2022.05*, University of New South Wales, Coursework Master of Information Technology (*Withdrew for Research*)
+- *2022.07 – 2026.07*, PhD studies in Information Systems, University of Technology Sydney (degree conferred November 2026).
+- *2021.09 – 2022.05*, Master of Information Technology coursework, University of New South Wales. I withdrew to begin my PhD at UTS.
+- *2016.09 – 2020.06*, Bachelor of Engineering in Computer Science and Technology, Changchun University of Science and Technology.
+
+<span class='anchor' id='-Scholarship'></span>
+
+# Research Support
+
+**[ANU Merit Allocation Scheme (ANUMAS) 2027](https://anumas.nci.org.au/outcomes/2027/)**<br>
+*Self-Driven Data-Science Agents that Turn Data into Decision-Ready Insights*<br>
+I am a **Chief Investigator (CI)** alongside Jing Jiang, with Ahad N. Zehmakan as Lead CI. Our team received **400 kSU** on NCI’s Gadi supercomputer. I also manage project membership and access at NCI as **Delegated Lead CI**.
 
 <span class='anchor' id='-Academic_Publications'></span>
 
-
 # 🧾 Academic Publications
+
+## Applied Machine Learning
+
+- [A hybrid framework fusing large language models and kinematic trajectory model for physically plausible lane change trajectory prediction](https://doi.org/10.1016/j.trc.2026.106215)<br>
+  Zhuo Cao, Zuduo Zheng, **Yunxiao Shi**, Mehmet Yildirimoglu, Min Xu, Shimul (Md. Mazharul) Haque<br>
+  *Transportation Research Part C: Emerging Technologies*, 196, Part A, 106215 (2027). Published online 11 December 2026.
+
+- [Vision-language sample scoring with dynamic coverage-centric strategies](https://doi.org/10.1016/j.engappai.2026.116201)<br>
+  Xing Zi, **Yunxiao Shi**, Taoyuan Zhu, Xian Tao, Jun Li, Min Xu, Prayag Tiwari, Mukesh Prasad<br>
+  *Engineering Applications of Artificial Intelligence*, 183, 116201 (2026).
 
 ## 🔍 Explainable Machine Learning and Recommender Systems
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/ACC-SGD-IE.png' width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/ACC-SGD-IE.png' width="100%"></div></div>
 
 <div class='paper-box-text' markdown="1">
 
-* *Accumulative SGD Influence Estimation for Data Attribution* [[Preview]](https://arxiv.org/abs/2510.26185) <br>
+* *Cross-Epoch Bias in SGD-based Leave-One-Out Influence: Analysis and Accumulative Correction* [[arXiv v2]](https://arxiv.org/abs/2510.26185v2) <br>
 
 **Yunxiao Shi**, Shuo Yang, Yixin Su, Rui Zhang, Min Xu
 
@@ -81,7 +104,7 @@ I am actively exploring research problems and potential collaborations in LLMs, 
 
 <div class='paper-box-text' markdown="1">
 
-* *Beyond KAN: Introducing KarSein for Adaptive High-Order Feature Interaction Modeling in CTR Prediction* [[Preview]](https://arxiv.org/abs/2408.08713) <br>
+* *Beyond KAN: Introducing KarSein for Adaptive High-Order Feature Interaction Modeling in CTR Prediction* [[Preview]](https://arxiv.org/abs/2408.08713) [[Publication]](https://doi.org/10.1145/3799425) <br>
 
 **Yunxiao Shi**, Wujiang Xu, Haimin Zhang, Qiang Wu, Min Xu
 
@@ -89,11 +112,23 @@ I am actively exploring research problems and potential collaborations in LLMs, 
 
 ## 🤖 LLM Agents for Information Retrieval and Recommendation
 
+- [What Does an Agent Need? Bundle-Aware Agent Resource Composition](https://arxiv.org/abs/2611.22030)<br>
+  **Yunxiao Shi**, Tingwei Chen, Dannong Xu, Ahad N. Zehmakan, Jialie Shen, Zhendong Chu, Qingsong Wen<br>
+  *Preprint*, November 2026.
+
+- [DetouR: Plugging Association Routes into Search Agents for Multi-hop Question Answering](https://arxiv.org/abs/2611.19967)<br>
+  Tingwei Chen, **Yunxiao Shi**, Zhendong Chu, Zhiying Deng, Min Xu, Qingsong Wen<br>
+  *Preprint*, November 2026.
+
+- [Adapting Embedding Models for Agent Capability Retrieval](https://arxiv.org/abs/2607.17347)<br>
+  Tingwei Chen, **Yunxiao Shi** (corresponding author), Zhengdong Chu, Qingsong Wen, Min Xu<br>
+  [AgentSearch Workshop at SIGIR 2026](https://agent-search.github.io/agentsearch-sigir26/) · **Oral presentation**
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/AgentSelect.png' width="100%"></div></div>
 
 <div class='paper-box-text' markdown="1">
 
-* *AgentSelect: Benchmark for Narrative Query-to-Agent Recommendation* [[Preview]](https://arxiv.org/abs/2603.03761) <br>
+* *AgentSelect: Benchmark for Narrative Query-to-Agent Recommendation* [[Preview]](https://arxiv.org/abs/2603.03761) [[Proceedings]](https://proceedings.mlr.press/v306/shi26ac.html) <br>
 
 **Yunxiao Shi**, Wujiang Xu, Tingwei Chen, Haoning Shang, Ling Yang, Yunfeng Wan, Zhuo Cao, Xing Zi, Dimitris N. Metaxas, Min Xu
 
@@ -174,18 +209,25 @@ Xing Zi, Jinghao Xiao, **Yunxiao Shi**, Xian Tao, Jun Li, Ali Braytee, Mukesh Pr
 Xing Zi, **Yunxiao Shi**, Taoyuan Zhu, Kairui Jin, Xian Tao, Jun Li, Karthick Thiyagarajan, Mukesh Prasad
 </div></div>
 
-<span class='anchor' id='-Scholarship'></span>
-
 <span class='anchor' id='-Teaching_Experience'></span>
 
-# 🎓 Teaching Experience
+# 🎓 Supervision and Teaching
+
+## Honours research project · ANU
+
+**Main supervisor** · [How Human Steering Propagates in Data Science Agents](https://comp.anu.edu.au/study/projects/how-human-steering-propagates-in-data-science-agents/)<br>
+Ahad N. Zehmakan and Jing Jiang are the co-supervisors. We study whether a change requested by an analyst reaches the code, intermediate results and final report produced by an AI agent.
 
 ## Teaching Assistant (UTS)
-- 48430 Fundamentals of C Programming, *2023.03 – 2024.06*
-- 41891/42891 Cloud Computing Infrastructure, *2022.07 – 2022.12* 
+- 48430 Fundamentals of C Programming, *2023.03 – 2024.06, 2026.03 – 2026.06*
+- 41891/42891 Cloud Computing Infrastructure, *2022.07 – 2022.12*
 
 ## Tutor (Educational Institution)
-- UTS 32513 Advanced Data Analytics Algorithms 
-- UTS 41043 Natural Language Processing 
+- UTS 32513 Advanced Data Analytics Algorithms
+- UTS 41043 Natural Language Processing
 - USYD COMP5318/COMP4318 Machine Learning and Data Mining
 - UNSW COMP9021 Principles of Programming
+
+# Professional Service
+
+I have reviewed for NeurIPS, ICLR, AAAI, IJCAI and The Web Conference, and for journals including *Artificial Intelligence*, *IEEE TKDE*, *ACM TOIS*, *IEEE TMM*, *Neural Networks*, *Frontiers in Artificial Intelligence* and *Frontiers in Computer Science*.

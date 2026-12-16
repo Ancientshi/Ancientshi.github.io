@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yunxiao Shi"
   avatar           : "images/me.jpg"
-  bio              : "Research Fellow at the Australian National University. My research interests include Recommender Systems, Agents, and RAG."
-  location         : "Australia Sydney"
+  bio              : "Research Fellow, School of Computing, Australian National University"
+  location         : "Canberra, Australia"
   employer         : 
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=yQZTu58AAAAJ&hl=zh-CN"
-  email            : "Yunxiao.Shi@student.uts.edu.au"
+  email            : "Yunxiao.Shi@anu.edu.au"
   researchgate     : 
   uri              : 
   bitbucket        :

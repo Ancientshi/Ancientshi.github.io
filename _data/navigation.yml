@@ -3,14 +3,17 @@ main:
   - title: "About Me"
     url: "/#-About_Me"
 
+  - title: "News"
+    url: "/#-News"
+
   - title: "Education"
     url: "/#-Education"
 
-  - title: "Academic Publications"
-    url: "/#-Academic_Publications"
-
-  - title: "Scholarship"
+  - title: "Research Support"
     url: "/#-Scholarship"
 
-  - title: "Teaching Experience"
+  - title: "Publications"
+    url: "/#-Academic_Publications"
+
+  - title: "Supervision & Teaching"
     url: "/#-Teaching_Experience"
