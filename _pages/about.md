@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Yunxiao Shi | Academic Homepage"
-description: "Yunxiao Shi's academic homepage, featuring research on LLM agents, retrieval-augmented generation, recommender systems, and information retrieval."
+description: "Yunxiao Shi, Research Fellow at the Australian National University. Research interests include information retrieval, recommender systems and human-centered AI agents."
 excerpt: ""
 author_profile: true
 redirect_from:
@@ -18,11 +18,7 @@ redirect_from:
 
 <span class='anchor' id='-About_Me'></span>
 
-I’m **Yunxiao Shi** (石韵虓, xiāo), a Research Fellow in the School of Computing at the Australian National University (ANU). I work with Dr Ahad N. Zehmakan and Prof. Jing Jiang. I received my PhD in Information Systems from the University of Technology Sydney (UTS), supervised by Prof. Min Xu and Prof. Qiang Wu.
-
-I study how large language model (LLM) agents find information, recommend resources and analyse data. My current work asks how agents choose the tools they need and how a change in an analyst’s instructions affects later steps in an analysis.
-
-I welcome collaborations on LLM agents, information retrieval and recommender systems. I also co-founded [Achieva AI](https://www.achieva-edu.com/), which develops software for international education.
+I’m **Yunxiao Shi** (石韵虓, xiāo), a Research Fellow in the School of Computing at the Australian National University (ANU). My research focuses on information retrieval, recommender systems and human-centered AI agents.
 
 <span class='anchor' id='-News'></span>
 
@@ -36,9 +32,9 @@ I welcome collaborations on LLM agents, information retrieval and recommender sy
 
 * *2026.12* — Our paper on [CHAMP and AMPToxPred](https://doi.org/10.1039/D6DD00506C), a dataset and a deep learning model for assessing antimicrobial peptide toxicity, appears in the December issue of *Digital Discovery*.
 
-* *2026.11* — UTS conferred my PhD in Information Systems on 25 November.
+* *2026.11* — The University of Technology Sydney (UTS) conferred my PhD in Information Systems on 25 November.
 
-* *2026.09* — I joined the School of Computing at ANU as a Research Fellow.
+* *2026.09* — I joined the School of Computing at ANU as a Research Fellow, working with Dr Ahad N. Zehmakan and Prof. Jing Jiang.
 
 * *2026.09* — *Engineering Applications of Artificial Intelligence* accepted [our paper on vision-language sample scoring](https://doi.org/10.1016/j.engappai.2026.116201). Congratulations to Xing! We started this collaboration as first-year PhD students.
 
@@ -48,13 +44,13 @@ I welcome collaborations on LLM agents, information retrieval and recommender sy
 
 * *2026.05* — ICML 2026 accepted [AgentSelect: Benchmark for Narrative Query-to-Agent Recommendation](https://proceedings.mlr.press/v306/shi26ac.html).
 
-* *2026.05* — Achieva AI was selected as a finalist for The PIEoneer Awards 2026 in the category of *Digital Innovation of the Year – Student Recruitment*.
+* *2026.05* — [Achieva AI](https://www.achieva-edu.com/), which I co-founded, was selected as a finalist for The PIEoneer Awards 2026 in the category of *Digital Innovation of the Year – Student Recruitment*.
 
 
 <span class='anchor' id='-Education'></span>
 
 # 🎓 Education
-- *2022.07 – 2026.07*, PhD studies in Information Systems, University of Technology Sydney (degree conferred November 2026).
+- *2022.07 – 2026.07*, PhD studies in Information Systems, University of Technology Sydney (degree conferred November 2026). My supervisors were Prof. Min Xu and Prof. Qiang Wu.
 - *2021.09 – 2022.05*, Master of Information Technology coursework, University of New South Wales. I withdrew to begin my PhD at UTS.
 - *2016.09 – 2020.06*, Bachelor of Engineering in Computer Science and Technology, Changchun University of Science and Technology.
 
