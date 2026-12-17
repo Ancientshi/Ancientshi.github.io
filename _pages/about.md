@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Yunxiao Shi | Academic Homepage"
-description: "Yunxiao Shi, Research Fellow at the Australian National University. Research interests include information retrieval, recommender systems and human-centered AI agents."
+description: "Yunxiao Shi, Research Fellow at the Australian National University. Research on human-centered AI agents for information retrieval and recommendation, retrieval-augmented generation, and data science."
 excerpt: ""
 author_profile: true
 redirect_from:
@@ -18,7 +18,9 @@ redirect_from:
 
 <span class='anchor' id='-About_Me'></span>
 
-I’m **Yunxiao Shi** (石韵虓, xiāo), a Research Fellow in the School of Computing at the Australian National University (ANU). My research focuses on information retrieval, recommender systems and human-centered AI agents.
+I’m **Yunxiao Shi** (石韵虓, xiāo), a Research Fellow in the School of Computing at the Australian National University (ANU). I study human-centered AI agents.
+
+My work in **information retrieval and recommendation** covers user modeling, ranking and agent selection ([ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/58ab3d5ad04589543889118f80654279-Abstract-Conference.html), [ACL Findings 2025](https://aclanthology.org/2025.findings-acl.300/), [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.667/), [ICML 2026](https://proceedings.mlr.press/v306/shi26ac.html)). In **retrieval-augmented generation (RAG)**, I study how to improve answer quality with fewer searches ([ECAI 2024](https://ebooks.iospress.nl/doi/10.3233/FAIA240748)). I currently work on **AI agents for data science** (ARC Discovery Project DP260104387).
 
 <span class='anchor' id='-News'></span>
 
