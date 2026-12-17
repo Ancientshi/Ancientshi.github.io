@@ -34,6 +34,8 @@ I welcome collaborations on LLM agents, information retrieval and recommender sy
 
 * *2026.12* — [ANUMAS 2027](https://anumas.nci.org.au/outcomes/2027/) awarded our team 400 kSU on NCI’s Gadi supercomputer for research on data science agents.
 
+* *2026.12* — Our paper on [CHAMP and AMPToxPred](https://doi.org/10.1039/D6DD00506C), a dataset and a deep learning model for assessing antimicrobial peptide toxicity, appears in the December issue of *Digital Discovery*.
+
 * *2026.11* — UTS conferred my PhD in Information Systems on 25 November.
 
 * *2026.09* — I joined the School of Computing at ANU as a Research Fellow.
@@ -73,6 +75,10 @@ I am a **Chief Investigator (CI)** alongside Jing Jiang, with Ahad N. Zehmakan a
 - [A hybrid framework fusing large language models and kinematic trajectory model for physically plausible lane change trajectory prediction](https://doi.org/10.1016/j.trc.2026.106215)<br>
   Zhuo Cao, Zuduo Zheng, **Yunxiao Shi**, Mehmet Yildirimoglu, Min Xu, Shimul (Md. Mazharul) Haque<br>
   *Transportation Research Part C: Emerging Technologies*, 196, Part A, 106215 (2027). Published online 11 December 2026.
+
+- [CHAMP and AMPToxPred: a machine-readable dataset of antimicrobial peptides and deep learning-based toxicity prediction](https://doi.org/10.1039/D6DD00506C)<br>
+  Zeqi Zhang, Hantian Fang, **Yunxiao Shi**, Yaxin Fan, Shan Bian, Jinlei Bian, Jing Zhang, Min Xu, Xiao Yang, Cong Ma<br>
+  *Digital Discovery*, 5(12), 5874–5888 (2026).
 
 - [Vision-language sample scoring with dynamic coverage-centric strategies](https://doi.org/10.1016/j.engappai.2026.116201)<br>
   Xing Zi, **Yunxiao Shi**, Taoyuan Zhu, Xian Tao, Jun Li, Min Xu, Prayag Tiwari, Mukesh Prasad<br>
