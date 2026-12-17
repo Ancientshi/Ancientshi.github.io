@@ -74,11 +74,13 @@ I am a **Chief Investigator (CI)** alongside Jing Jiang, with Ahad N. Zehmakan a
 
 - [A hybrid framework fusing large language models and kinematic trajectory model for physically plausible lane change trajectory prediction](https://doi.org/10.1016/j.trc.2026.106215)<br>
   Zhuo Cao, Zuduo Zheng, **Yunxiao Shi**, Mehmet Yildirimoglu, Min Xu, Shimul (Md. Mazharul) Haque<br>
-  *Transportation Research Part C: Emerging Technologies*, 196, Part A, 106215 (2027). Published online 11 December 2026.
+  *Transportation Research Part C: Emerging Technologies*, 196, Part A, 106215 (2027). Published online 11 December 2026.<br>
+  <small>2025 CAS Zone 1 (Engineering, Top) · 2025 IF 8.4</small>
 
 - [CHAMP and AMPToxPred: a machine-readable dataset of antimicrobial peptides and deep learning-based toxicity prediction](https://doi.org/10.1039/D6DD00506C)<br>
   Zeqi Zhang, Hantian Fang, **Yunxiao Shi**, Yaxin Fan, Shan Bian, Jinlei Bian, Jing Zhang, Min Xu, Xiao Yang, Cong Ma<br>
-  *Digital Discovery*, 5(12), 5874–5888 (2026).
+  *Digital Discovery*, 5(12), 5874–5888 (2026).<br>
+  <small>2025 CAS Zone 2 (Computer Science) · 2025 IF 7.1</small>
 
 - [Vision-language sample scoring with dynamic coverage-centric strategies](https://doi.org/10.1016/j.engappai.2026.116201)<br>
   Xing Zi, **Yunxiao Shi**, Taoyuan Zhu, Xian Tao, Jun Li, Min Xu, Prayag Tiwari, Mukesh Prasad<br>
@@ -205,8 +207,9 @@ Wujiang Xu, Qitian Wu, Zujie Liang, Jiaojiao Han, Xuying Ning, **Yunxiao Shi**, 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2025</div><img src='https://arxiv.org/html/2508.07918v1/Figure/RSVLM-QA_Pipeline.png'  width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-- *RSVLM-QA: A Benchmark Dataset for Remote Sensing Vision Language Model-based Question Answering* [[Preview]](https://arxiv.org/abs/2508.07918) <br>
-Xing Zi, Jinghao Xiao, **Yunxiao Shi**, Xian Tao, Jun Li, Ali Braytee, Mukesh Prasad
+- *RSVLM-QA: A Benchmark Dataset for Remote Sensing Vision Language Model-based Question Answering* [[Proceedings]](https://doi.org/10.1145/3746027.3758235) [[arXiv]](https://arxiv.org/abs/2508.07918) <br>
+Xing Zi, Jinghao Xiao, **Yunxiao Shi**, Xian Tao, Jun Li, Ali Braytee, Mukesh Prasad<br>
+*ACM Multimedia 2025*, [Datasets Track](https://acmmm2025.org/accepted-papers-datasets/), pp. 12905–12911.
 </div></div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ADMA 2024</div><img src='https://media.springernature.com/lw685/springer-static/image/chp%3A10.1007%2F978-981-96-0811-9_7/MediaObjects/628584_1_En_7_Fig4_HTML.png'  width="100%"></div></div>
