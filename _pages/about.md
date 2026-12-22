@@ -26,6 +26,8 @@ My work in **information retrieval and recommendation** covers user modeling, ra
 
 # 📰 News
 
+* *2026.12* — [NCMAS 2027](https://my.nci.org.au/mancini/ncmas/2027/outcomes) awarded our team the full 1,000 kSU we requested on NCI’s Gadi supercomputer for research on data science agents.
+
 * *2026.12* — I am the main supervisor for a new [ANU Honours project on human steering in data science agents](https://comp.anu.edu.au/study/projects/how-human-steering-propagates-in-data-science-agents/).
 
 * *2026.12* — Our [paper on predicting lane change trajectories](https://doi.org/10.1016/j.trc.2026.106215) with colleagues at the University of Queensland, Queensland University of Technology and UTS appeared online in *Transportation Research Part C: Emerging Technologies*.
@@ -59,6 +61,10 @@ My work in **information retrieval and recommendation** covers user modeling, ra
 <span class='anchor' id='-Scholarship'></span>
 
 # Research Support
+
+**[National Computational Merit Allocation Scheme (NCMAS) 2027](https://my.nci.org.au/mancini/ncmas/2027/outcomes)**<br>
+*Execution-Adaptive Data Science Agents: Coordinating Task Decomposition, Resource Composition, and Verification*<br>
+As a **postdoctoral researcher** on the project, I helped prepare the proposal. Our team, led by Jing Jiang, received **1,000 kSU** on NCI’s Gadi supercomputer (NCMAS-2027-39).
 
 **[ANU Merit Allocation Scheme (ANUMAS) 2027](https://anumas.nci.org.au/outcomes/2027/)**<br>
 *Self-Driven Data-Science Agents that Turn Data into Decision-Ready Insights*<br>
