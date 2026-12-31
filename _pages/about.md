@@ -248,7 +248,7 @@ Ahad N. Zehmakan and Jing Jiang are the co-supervisors. We study whether a chang
 # Professional Service
 
 * **Conference Reviewer**
-    * NeurIPS, ICLR, AAAI, IJCAI, ECAI, ACL, The Web Conference (WWW)
+    * NeurIPS, ICML, ICLR, AAAI, IJCAI, ECAI, ACL, The Web Conference (WWW)
 * **Journal Reviewer**
     * Artificial Intelligence (AIJ)
     * IEEE Transactions on Knowledge and Data Engineering (TKDE)
