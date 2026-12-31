@@ -64,6 +64,8 @@ My work in **information retrieval and recommendation** covers user modeling, ra
 
 # Grants
 
+**National talent program in China** · Selected in December 2026
+
 **[National Computational Merit Allocation Scheme (NCMAS) 2027](https://my.nci.org.au/mancini/ncmas/2027/outcomes)**<br>
 *Execution-Adaptive Data Science Agents: Coordinating Task Decomposition, Resource Composition, and Verification*<br>
 As a **postdoctoral researcher** on the project, I helped prepare the proposal. Our team, led by Jing Jiang, received **1,000 kSU** on NCI’s Gadi supercomputer (NCMAS-2027-39).
