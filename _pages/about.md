@@ -26,6 +26,8 @@ My work in **information retrieval and recommendation** covers user modeling, ra
 
 # 📰 News
 
+* *2026.12* — I was selected for a national talent program in China.
+
 * *2026.12* — [NCMAS 2027](https://my.nci.org.au/mancini/ncmas/2027/outcomes) awarded our team the full 1,000 kSU we requested on NCI’s Gadi supercomputer for research on data science agents.
 
 * *2026.12* — I am the main supervisor for a new [ANU Honours project on human steering in data science agents](https://comp.anu.edu.au/study/projects/how-human-steering-propagates-in-data-science-agents/).
@@ -241,6 +243,17 @@ Ahad N. Zehmakan and Jing Jiang are the co-supervisors. We study whether a chang
 - USYD COMP5318/COMP4318 Machine Learning and Data Mining
 - UNSW COMP9021 Principles of Programming
 
+<span class='anchor' id='-Service'></span>
+
 # Professional Service
 
-I have reviewed for NeurIPS, ICLR, AAAI, IJCAI and The Web Conference, and for journals including *Artificial Intelligence*, *IEEE TKDE*, *ACM TOIS*, *IEEE TMM*, *Neural Networks*, *Frontiers in Artificial Intelligence* and *Frontiers in Computer Science*.
+* **Conference Reviewer**
+    * NeurIPS, ICLR, AAAI, IJCAI, The Web Conference (WWW)
+* **Journal Reviewer**
+    * Artificial Intelligence (AIJ)
+    * IEEE Transactions on Knowledge and Data Engineering (TKDE)
+    * ACM Transactions on Information Systems (TOIS)
+    * IEEE Transactions on Multimedia (TMM)
+    * Neural Networks (NN)
+    * Frontiers in Artificial Intelligence
+    * Frontiers in Computer Science
