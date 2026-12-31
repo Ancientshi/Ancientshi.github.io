@@ -60,9 +60,9 @@ My work in **information retrieval and recommendation** covers user modeling, ra
 - *2021.09 – 2022.05*, Master of Information Technology coursework, University of New South Wales. I withdrew to begin my PhD at UTS.
 - *2016.09 – 2020.06*, Bachelor of Engineering in Computer Science and Technology, Changchun University of Science and Technology.
 
-<span class='anchor' id='-Scholarship'></span>
+<span class='anchor' id='-Grants'></span><span id='-Scholarship'></span><span id='research-support'></span>
 
-# Research Support
+# Grants
 
 **[National Computational Merit Allocation Scheme (NCMAS) 2027](https://my.nci.org.au/mancini/ncmas/2027/outcomes)**<br>
 *Execution-Adaptive Data Science Agents: Coordinating Task Decomposition, Resource Composition, and Verification*<br>
